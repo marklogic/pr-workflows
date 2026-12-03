@@ -1,10 +1,11 @@
+# Copyright (c) 2025-2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
 name: TruffleHog Secret Scan
 
 on:
   # Direct trigger for org-level repository rulesets — works for PRs from forks
   # since pull_request_target runs with base repo context. The GITHUB_TOKEN is
   # explicitly scoped to least privilege in the job permissions block below.
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
   # Also support being called as a reusable workflow from individual repos
