@@ -1,3 +1,4 @@
+# Copyright (c) 2025-2026 Progress Software Corporation and/or its subsidiaries or affiliates. All Rights Reserved.
 name: 🏷️ JIRA ID Validator
 
 on:
@@ -16,7 +17,7 @@ jobs:
       pr-title: ${{ github.event.pull_request.title }}
   copyright-validation:
     name: © Validate Copyright Headers
-    uses: marklogic/pr-workflows/.github/workflows/copyright-check.yml@satish-githubAct-fix
+    uses: marklogic/pr-workflows/.github/workflows/copyright-check.yml@main
     permissions:
       contents: read
       pull-requests: write
