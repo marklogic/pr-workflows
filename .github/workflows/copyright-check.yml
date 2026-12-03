@@ -7,7 +7,7 @@ on:
   # Fork code is only read as text by the trusted copyrightcheck.py script;
   # no fork code is executed. Worst case from a malicious .copyrightconfig
   # is the check passes (policy bypass), not code execution.
-  pull_request_target:
+  pull_request:
     types: [opened, edited, synchronize, reopened]
 
   # Also support being called as a reusable workflow from individual repos
