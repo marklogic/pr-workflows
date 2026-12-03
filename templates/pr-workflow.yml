@@ -16,7 +16,7 @@ jobs:
       pr-title: ${{ github.event.pull_request.title }}
   copyright-validation:
     name: © Validate Copyright Headers
-    uses: marklogic/pr-workflows/.github/workflows/copyright-check.yml@main
+    uses: marklogic/pr-workflows/.github/workflows/copyright-check.yml@satish-githubAct-fix
     permissions:
       contents: read
       pull-requests: write
